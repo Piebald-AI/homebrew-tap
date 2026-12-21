@@ -10,23 +10,23 @@ class Splitrail < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/Piebald-AI/splitrail/releases/download/v3.13.2/splitrail-v3.13.2-aarch64-apple-darwin.tar.gz"
-      sha256 "b877ef4c6aa25e31b21cdecc80f878f88401be35e277d725c2142552419e5272"
+      url "https://github.com/Piebald-AI/splitrail/releases/download/v3.13.3/splitrail-v3.13.3-aarch64-apple-darwin.tar.gz"
+      sha256 "893d4296bc3121ba94635f4b883ce48f946da355227d00795ff819eef4c5add8"
     end
     on_intel do
-      url "https://github.com/Piebald-AI/splitrail/releases/download/v3.13.2/splitrail-v3.13.2-x86_64-apple-darwin.tar.gz"
-      sha256 "c86bd773252b1d3e9cd78c225437b7dca45b6a397adbe10f956c60771fd0f660"
+      url "https://github.com/Piebald-AI/splitrail/releases/download/v3.13.3/splitrail-v3.13.3-x86_64-apple-darwin.tar.gz"
+      sha256 "6dbbb5e64000345319b6929519639c1eb998b6e7796285e142af9ce89269f908"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/Piebald-AI/splitrail/releases/download/v3.13.2/splitrail-v3.13.2-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "3350e4b596a0e79956ddd98c61b3c71cf9435fd19a9e864109237bae7bda9243"
+      url "https://github.com/Piebald-AI/splitrail/releases/download/v3.13.3/splitrail-v3.13.3-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "57323aabc480b6f2795e9d19018d27b4903d7e80403e62d975d9de92bdaaa67f"
     end
     on_intel do
-      url "https://github.com/Piebald-AI/splitrail/releases/download/v3.13.2/splitrail-v3.13.2-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "4d154988a8a361e4de4a8951c5b9ff6e56d64ff59fcc92358a225e2e7d2eb04e"
+      url "https://github.com/Piebald-AI/splitrail/releases/download/v3.13.3/splitrail-v3.13.3-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "1b48dcd824070c989fa197ff266f2c47ee72baa6419c7510515a366f790034a3"
     end
   end
 
