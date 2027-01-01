@@ -54,4 +54,4 @@ brew uninstall splitrail
 
 -----
 
-Copyright © 2026 [Piebald LLC](https://piebald.ai).
+Copyright © 2027 [Piebald LLC](https://piebald.ai).
